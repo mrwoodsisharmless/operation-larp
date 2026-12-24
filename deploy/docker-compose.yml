@@ -1,0 +1,9 @@
+services:
+  game-server-1:
+    image: ${LARP_IMAGE:?set LARP_IMAGE, e.g. ghcr.io/youruser/operation-larp/game-server:latest}
+    command: ["0.0.0.0:7777"]
+    ports:
+      - "7777:7777/udp"
+    restart: unless-stopped
+
+  # Another match server: copy the block above and change the port, e.g. 7778.

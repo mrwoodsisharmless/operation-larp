@@ -1,0 +1,15 @@
+[package]
+name = "game-server"
+edition.workspace = true
+version.workspace = true
+
+[[bin]]
+name = "game-server"
+path = "src/main.rs"
+
+[[bin]]
+name = "bot"
+path = "src/bin/bot.rs"
+
+[dependencies]
+larp-proto.workspace = true
